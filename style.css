@@ -1,0 +1,70 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.logo {
+  margin-top: 32px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-text {
+  font-family: 'Brush Script MT', cursive, Arial, sans-serif;
+  font-size: 2.5rem;
+  color: #d80000;
+  background: #ffe600;
+  padding: 12px 36px;
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(216,0,0,0.12);
+  border: 3px solid #d80000;
+  letter-spacing: 2px;
+}
+}
+
+.controls {
+  margin: 32px 0 16px 0;
+}
+
+button {
+  padding: 10px 24px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover {
+  background: #0056b3;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 960px;
+  height: 960px;
+  background: #fff;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+.square {
+  box-sizing: border-box;
+  border: 1px solid #e0e0e0;
+  background: #fafafa;
+  transition: background 0.2s;
+}
+
+.square.hovered {
+  background: #007bff;
+}
